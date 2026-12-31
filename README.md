@@ -1,6 +1,6 @@
 # Aerial Views No Animals (AVNA / Cat-Safe)
 
-A custom **V5 CSV media list** for the [Aerial Views](https://github.com/theothernt/AerialViews) screensaver app on Android TV, Google TV, Nvidia Shield, and Fire TV.
+A custom **CSV media list** for the [Aerial Views](https://github.com/theothernt/AerialViews) screensaver app on Android TV, Google TV, Nvidia Shield, and Fire TV.
 
 ## Why This List Exists
 * **Cat-Safe (No Animals):** Every clip featuring wildlife, birds, fish, or other moving creatures has been removed because my cats kept jumping at the TV.
